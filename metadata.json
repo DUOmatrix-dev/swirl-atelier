@@ -1,0 +1,6 @@
+{
+  "name": "SWIRL — Artisanal Brioche Cinnamon Rolls",
+  "description": "Luxury small-batch brioche cinnamon rolls hand-rolled with Korintje cinnamon, cultured butter, Madagascar vanilla bean glaze, and salted amber caramel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

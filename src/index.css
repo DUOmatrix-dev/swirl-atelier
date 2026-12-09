@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", "Cormorant Garamond", Georgia, serif;
+  --font-editorial: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  --color-ivory: #FBF9F5;
+  --color-espresso: #1A1412;
+  --color-muted-ivory: #5C534E;
+  --color-oat: #E5D7C4;
+  --color-muted-oat: #4A403A;
+  --color-obsidian: #14110F;
+  --color-muted-obsidian: #B8ADA6;
+  --color-sand: #D6C5B3;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: auto;
+    background-color: #FBF9F5;
+    color: #1A1412;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Custom hairline scrollbars for drawers */
+.swirl-scroll::-webkit-scrollbar {
+  width: 5px;
+}
+.swirl-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.swirl-scroll::-webkit-scrollbar-thumb {
+  background: rgba(26, 20, 18, 0.18);
+  border-radius: 9999px;
+}
